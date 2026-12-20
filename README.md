@@ -2,7 +2,7 @@
 
 I only tested Word, Excel, and PowerPoint without online feature (except templates) working, without Hardware acceleration, and without external data sources (e.g databases) and macros for Excel. `ospp.vbs` isn't working too
 
-### Bottles Setup
+## Bottles Setup
 - Install Bottles
 ```
 flatpak install flathub com.usebottles.bottles
@@ -19,7 +19,7 @@ flatpak override com.usebottles.bottles --user --share=ipc
 flatpak override com.usebottles.bottles --user --device=dri
 ```
 
-### Office 2007
+## Office 2007
 - Download runner (skip if already exists)
 
 Using winecx 24.0.7 32-bit
@@ -54,7 +54,7 @@ reg add "HKEY_CURRENT_USER\Software\Wine\Direct2D" /v max_version_factory /t REG
 reg add "HKEY_CURRENT_USER\Software\Microsoft\Office\12.0\Common\Graphics" /v DisableHardwareAcceleration /t REG_DWORD /d 1 /f
 ```
 
-### Office 2010
+## Office 2010
 
 - Download runner (skip if already exists)
 
@@ -96,7 +96,7 @@ reg add "HKLM\SOFTWARE\Microsoft\SoftwareProtectionPlatform" /v KeyManagementSer
 reg add "HKLM\SOFTWARE\Microsoft\SoftwareProtectionPlatform" /v KeyManagementServicePort /t REG_SZ /d "1688" /f
 ```
 
-### Office 2013
+## Office 2013
 
 - Download runner (skip if already exists)
 
@@ -138,7 +138,7 @@ reg add "HKLM\SOFTWARE\Microsoft\SoftwareProtectionPlatform" /v KeyManagementSer
 reg add "HKLM\SOFTWARE\Microsoft\SoftwareProtectionPlatform" /v KeyManagementServicePort /t REG_SZ /d "1688" /f
 ```
 
-### Office 2016
+## Office 2016
 
 - Download runner (skip if already exists)
 
@@ -204,13 +204,17 @@ bottle > settings > manage drives > letter (Y is reccomended) > path that you wa
 
 Replace `$USER` with your real username, and `office2016` with your office version
 
-### Working Copies
+## Working Copies
 https://archive.org/details/officemsivl
 
-### WineCX Build Repository
+## Ohook Activation (2010-2016)
+- https://gist.github.com/0nix210/341e7e9c0fb78dd236ef975e6e21b934
+- https://github.com/Asicosilomu/ohook-linux
+
+## WineCX Build Repository
 [![Readme Card](https://github-readme-stats-fast.vercel.app/api/pin/?username=arfshl&repo=winecx-bottles&theme=transparent)](https://github.com/arfshl/winecx-bottles)
 
-### Original Sourceslist
+## Original Sourceslist
 - https://www.youtube.com/watch?v=YvrUd8I_RPY
 - https://github.com/Rustring/MsOffice-On-WineBottles-Improved
 - https://github.com/tazihad/msoffice-bottle
